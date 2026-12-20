@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="3.InvoiceConnector.Application/InvoiceConnector.Application.csproj" />
+  <Project Path="4.InvoiceConnector.Infrastructure/InvoiceConnector.Infrastructure.csproj" />
+  <Project Path="2.InvoiceConnector.Messaging/InvoiceConnector.Messaging.csproj" />
+  <Project Path="5.InvoiceConnector.KeyTests/InvoiceConnector.KeyTests.csproj" />
+  <Project Path="1.InvoiceConnector.WindowsService/InvoiceConnector.WindowsService.csproj" />
+  <Project Path="Shared/Shared.csproj" />
+</Solution>
