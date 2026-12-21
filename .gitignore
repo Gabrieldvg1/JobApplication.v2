@@ -1,0 +1,45 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+artifacts/
+publish/
+
+# Test results and coverage
+[Tt]est[Rr]esults/
+coverage*.json
+coverage*.xml
+*.coverage
+*.trx
+
+# IDEs and editors
+.vs/
+.idea/
+*.user
+*.suo
+*.userprefs
+*.DotSettings.user
+.vscode/*
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+
+# SQLite temporary files (the database itself, data/accounting.db, stays tracked)
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Logs
+*.log
+
+# Local settings and secrets
+appsettings.*.local.json
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
